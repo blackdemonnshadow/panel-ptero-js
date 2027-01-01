@@ -3,7 +3,7 @@ set -euo pipefail
 
 # ==============================================================================
 # ptero-js — Pterodactyl Panel v1.15.2 (Node.js + Java Edition)
-# Made by Jishnu (JTG STUDIO 2026)
+# Made by DEMON (alphahosting)
 # GitHub: https://github.com/JishnuTheGamer/ptero-js
 # ==============================================================================
 
